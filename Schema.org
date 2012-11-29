@@ -1,3 +1,37 @@
 * What is the "Schema"?
-** testing this
-and that as well
+
+  The schema in question is literally the schema file (probably
+  schema.xml) used by the Solr server. However, this probably isn't
+  the most useful way to think about it for our purposes.
+
+  A better way to think about it might be that it is a set of shared
+  information and assumptions about the data in the Solr server shared
+  with the client (bbop.manager) library. For what we do, the
+  information is shared either by a JSON variable (amigo.data.golr in
+  a lot of cases--a data blob used to initialize bbop.golr.conf) or
+  YAML files (such those found in AmiGO 2's metadata/ directory). In
+  fact, in our case, the JSON variable is rather directly generated
+  from the YAML files.
+
+  Now that we 
+  While one could theoretically generate these files from the schem
+  In fact, 
+
+* What Are the Fields?
+
+  Although the JSON schema blob is more used by us in practice, since
+  it is derived from the YAML files (and has a very simple map) lets
+  first examine one of them in more detail.
+
+  TODO
+
+* What is a Personality?
+
+  Given what we have now, a personality is just the set of assumptions
+  defined in a single YAML file (or, more practically, defined in a
+  field of the JSON hash).
+
+  In our example, by setting the personality to "bbop_ont", we...
+
+  TODO
+

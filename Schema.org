@@ -13,9 +13,10 @@
   fact, in our case, the JSON variable is rather directly generated
   from the YAML files.
 
-  Now that we 
-  While one could theoretically generate these files from the schem
-  In fact, 
+  Now that we TODO
+
+  While one could theoretically generate these files from the schema ???
+  In fact, ???
 
 * What Are the Fields?
 

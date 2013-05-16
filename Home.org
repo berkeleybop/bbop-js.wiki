@@ -9,14 +9,6 @@ Welcome to the BBOP JS wiki!
   those, see Other Resources at the bottom.
 
 * Major Code Areas
-** Graphs
-
-   A large chunk of BBOP JS is devoted to handling graphs--a natural
-   development due to the developers' desire to work with and
-   visualize ontologies and phylogenic trees.
-
-   TODO
-
 ** Solr, GOlr, etc.
 
    Another major portion of the code deals with interacting with
@@ -31,6 +23,14 @@ Welcome to the BBOP JS wiki!
    then called a GOlr server, a portmanteau of Gene Ontology (where
    this development started) and Solr. A more complete discussion of
    GOlr schema can be found [[https://github.com/kltm/bbop-js/wiki/Schema][here]].
+
+** Graphs
+
+   A large chunk of BBOP JS is devoted to handling graphs--a natural
+   development due to the developers' desire to work with and
+   visualize ontologies and phylogenic trees.
+
+   TODO
 
 ** Utilities
 
@@ -63,3 +63,4 @@ Welcome to the BBOP JS wiki!
   - [[http://cdn.berkeleybop.org/jsapi/bbop-js/docs/index.html][API docs]]
   - [[http://cdn.berkeleybop.org/jsapi/bbop-js/demo/index.html][Demos]]
   - AmiGO 2
+  - [[https://github.com/kltm/bbop-js/tree/master/lib/bbop][Unit tests]]

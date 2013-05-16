@@ -18,8 +18,12 @@
   While one could theoretically generate these files from the schema ???
   In fact, ???
 
-* What Are the Fields?
+* The Current State of the Schema
 
+  You can take a direct look at the current [[https://github.com/kltm/amigo/blob/master/golr/solr/conf/schema.xml][schema]] used for AmiGO 2 at
+  GitHub or look the [[https://github.com/kltm/amigo/tree/master/metadata][files]] that it is derived from (using OWLTools).
+
+* What Are the Fields?
   Although the JSON schema blob is more used by us in practice, since
   it is derived from the YAML files (and has a very simple map) lets
   first examine one of them in more detail.

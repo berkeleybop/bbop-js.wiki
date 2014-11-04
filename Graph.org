@@ -29,7 +29,7 @@ This is an overview of the graph structure used in BBOP JS.
   will clobber each other internally.
 
   Another common property of a node is its label, or identifying
-  readable string. This is the property *lbl*. This is an optional
+  readable string. This is the property *lbl*. This is an /optional/
   property.
 
   Nodes may also have an arbitrary *meta* property passed along for

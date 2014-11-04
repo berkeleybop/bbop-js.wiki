@@ -5,6 +5,8 @@
   the [[https://github.com/kltm/bbop-js/wiki/TopologyGraph][topology graph]] and [[https://github.com/kltm/bbop-js/wiki/TransitivityGraph][transitivity graph]] pages for the discussion
   of specific instances of graph that appear in GOlr.
 
+  By convention, these types of graph blobs in GOlr end in "_graph_json".
+
 * How to make a graph.
 
   While the API is fairly abstract, there is a standard JSON object to
@@ -108,14 +110,6 @@
             "id": "GO:0042440"
         },
         {
-            "lbl": "pigment metabolic process involved in pigment accumulation",
-            "id": "GO:0043475"
-        },
-        {
-            "lbl": "pigment metabolic process involved in developmental pigmentation",
-            "id": "GO:0043324"
-        },
-        {
             "lbl": "single-organism process",
             "id": "GO:0044699"
         },
@@ -130,10 +124,6 @@
         {
             "lbl": "metabolic process",
             "id": "GO:0008152"
-        },
-        {
-            "lbl": "ocellus pigment metabolic process",
-            "id": "GO:0046158"
         },
         {
             "lbl": "biological_process",
@@ -178,23 +168,8 @@
         },
         {
             "pred": "is_a",
-            "obj": "GO:0043474",
-            "sub": "GO:0046158"
-        },
-        {
-            "pred": "is_a",
-            "obj": "GO:0043474",
-            "sub": "GO:0043324"
-        },
-        {
-            "pred": "is_a",
             "obj": "GO:0008150",
             "sub": "GO:0044699"
-        },
-        {
-            "pred": "is_a",
-            "obj": "GO:0043474",
-            "sub": "GO:0043475"
         }
     ]
 }

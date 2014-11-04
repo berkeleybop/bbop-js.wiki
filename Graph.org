@@ -9,8 +9,8 @@ This is an overview of the graph structure used in BBOP JS.
 
   In this model--and we're going to be talking about the JSON model
   for construction and storage here on out, not the underlying model
-  which is rather more complex)-- a graph is a list of "nodes" and
-  "edges". A trivial degenerate graph would be:
+  which is rather more complex)-- a graph is a list of *nodes* and
+  *edges*. A trivial degenerate graph would be:
 
   #+BEGIN_SRC json
 {

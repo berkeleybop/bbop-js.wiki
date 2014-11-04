@@ -13,7 +13,10 @@ This is an overview of the graph structure used in BBOP JS.
   edges. A trivial degenerate graph would be:
 
   #+BEGIN_SRC json
-  {"nodes":[], "edges": []}
+{
+    "edges": [],
+    "nodes": []
+}
   #+END_SRC
 
 * An Example
@@ -22,5 +25,104 @@ This is an overview of the graph structure used in BBOP JS.
   define all aspects of the graph would be:
 
   #+BEGIN_SRC json
-  {\"nodes\":[{\"id\":\"GO:0044710\",\"lbl\":\"single-organism metabolic process\"},{\"id\":\"GO:0042440\",\"lbl\":\"pigment metabolic process\"},{\"id\":\"GO:0043475\",\"lbl\":\"pigment metabolic process involved in pigment accumulation\"},{\"id\":\"GO:0043324\",\"lbl\":\"pigment metabolic process involved in developmental pigmentation\"},{\"id\":\"GO:0044699\",\"lbl\":\"single-organism process\"},{\"id\":\"GO:0043474\",\"lbl\":\"pigment metabolic process involved in pigmentation\"},{\"id\":\"GO:0043473\",\"lbl\":\"pigmentation\"},{\"id\":\"GO:0008152\",\"lbl\":\"metabolic process\"},{\"id\":\"GO:0046158\",\"lbl\":\"ocellus pigment metabolic process\"},{\"id\":\"GO:0008150\",\"lbl\":\"biological_process\"}],\"edges\":[{\"sub\":\"GO:0043473\",\"obj\":\"GO:0044699\",\"pred\":\"is_a\"},{\"sub\":\"GO:0044710\",\"obj\":\"GO:0044699\",\"pred\":\"is_a\"},{\"sub\":\"GO:0043474\",\"obj\":\"GO:0043473\",\"pred\":\"part_of\"},{\"sub\":\"GO:0042440\",\"obj\":\"GO:0044710\",\"pred\":\"is_a\"},{\"sub\":\"GO:0043474\",\"obj\":\"GO:0042440\",\"pred\":\"is_a\"},{\"sub\":\"GO:0044710\",\"obj\":\"GO:0008152\",\"pred\":\"is_a\"},{\"sub\":\"GO:0008152\",\"obj\":\"GO:0008150\",\"pred\":\"is_a\"},{\"sub\":\"GO:0046158\",\"obj\":\"GO:0043474\",\"pred\":\"is_a\"},{\"sub\":\"GO:0043324\",\"obj\":\"GO:0043474\",\"pred\":\"is_a\"},{\"sub\":\"GO:0044699\",\"obj\":\"GO:0008150\",\"pred\":\"is_a\"},{\"sub\":\"GO:0043475\",\"obj\":\"GO:0043474\",\"pred\":\"is_a\"}]}
-  #+END_SRC
+{
+    "edges": [
+        {
+            "pred": "is_a",
+            "obj": "GO:0044699",
+            "sub": "GO:0043473"
+        },
+        {
+            "pred": "is_a",
+            "obj": "GO:0044699",
+            "sub": "GO:0044710"
+        },
+        {
+            "pred": "part_of",
+            "obj": "GO:0043473",
+            "sub": "GO:0043474"
+        },
+        {
+            "pred": "is_a",
+            "obj": "GO:0044710",
+            "sub": "GO:0042440"
+        },
+        {
+            "pred": "is_a",
+            "obj": "GO:0042440",
+            "sub": "GO:0043474"
+        },
+        {
+            "pred": "is_a",
+            "obj": "GO:0008152",
+            "sub": "GO:0044710"
+        },
+        {
+            "pred": "is_a",
+            "obj": "GO:0008150",
+            "sub": "GO:0008152"
+        },
+        {
+            "pred": "is_a",
+            "obj": "GO:0043474",
+            "sub": "GO:0046158"
+        },
+        {
+            "pred": "is_a",
+            "obj": "GO:0043474",
+            "sub": "GO:0043324"
+        },
+        {
+            "pred": "is_a",
+            "obj": "GO:0008150",
+            "sub": "GO:0044699"
+        },
+        {
+            "pred": "is_a",
+            "obj": "GO:0043474",
+            "sub": "GO:0043475"
+        }
+    ],
+    "nodes": [
+        {
+            "lbl": "single-organism metabolic process",
+            "id": "GO:0044710"
+        },
+        {
+            "lbl": "pigment metabolic process",
+            "id": "GO:0042440"
+        },
+        {
+            "lbl": "pigment metabolic process involved in pigment accumulation",
+            "id": "GO:0043475"
+        },
+        {
+            "lbl": "pigment metabolic process involved in developmental pigmentation",
+            "id": "GO:0043324"
+        },
+        {
+            "lbl": "single-organism process",
+            "id": "GO:0044699"
+        },
+        {
+            "lbl": "pigment metabolic process involved in pigmentation",
+            "id": "GO:0043474"
+        },
+        {
+            "lbl": "pigmentation",
+            "id": "GO:0043473"
+        },
+        {
+            "lbl": "metabolic process",
+            "id": "GO:0008152"
+        },
+        {
+            "lbl": "ocellus pigment metabolic process",
+            "id": "GO:0046158"
+        },
+        {
+            "lbl": "biological_process",
+            "id": "GO:0008150"
+        }
+    ]
+}  #+END_SRC

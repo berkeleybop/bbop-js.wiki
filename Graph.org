@@ -13,7 +13,7 @@ This is an overview of the graph structure used in BBOP JS.
   edges. A trivial degenerate graph would be:
 
   #+BEGIN_SRC json
-  {\"nodes\":[], \"edges\": []}
+  {"nodes":[], "edges": []}
   #+END_SRC
 
 * An Example

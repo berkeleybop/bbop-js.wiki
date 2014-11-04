@@ -30,7 +30,12 @@ Welcome to the BBOP JS wiki!
    development due to the developers' desire to work with and
    visualize ontologies and phylogenic trees.
 
-   TODO
+   The current JS API for graphs can be found [[https://kltm.github.io/bbop-js/docs/files/model-js.html][here]]. As far as the API
+   is concerned, there is a single type of [[https://github.com/kltm/bbop-js/wiki/Graph][graph]] (not counting
+   sub-classes). However, to prevent re-implementing complicated and
+   fiddly reasoning in the client, GOlr supplies two types of graphs
+   with different purposes in mind: the [[https://github.com/kltm/bbop-js/wiki/TopologyGraph][topology graph]] and the
+   [[https://github.com/kltm/bbop-js/wiki/TransitivityGraph][transitivity graph]].
 
 ** Utilities
 
@@ -60,7 +65,7 @@ Welcome to the BBOP JS wiki!
 * Other Resources
 
   - [[https://github.com/kltm/bbop-js][Overview]]
-  - [[http://cdn.berkeleybop.org/jsapi/bbop-js/docs/index.html][API docs]]
+  - [[http://kltm.github.io/bbop-js/docs/index.html][API docs]]
   - [[http://cdn.berkeleybop.org/jsapi/bbop-js/demo/index.html][Demos]]
-  - AmiGO 2
+  - [[http://amigo.geneontology.org][AmiGO 2]]
   - [[https://github.com/kltm/bbop-js/tree/master/lib/bbop][Unit tests]]

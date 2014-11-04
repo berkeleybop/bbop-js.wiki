@@ -19,20 +19,20 @@ This is an overview of the graph structure used in BBOP JS.
 }
   #+END_SRC
 
-  Graphs may also have an arbitrary "meta" property passed along for
+  Graphs may also have an arbitrary *meta* property passed along for
   user and sub-class purposes. (TODO: is this actually true?)
 
 ** Nodes
 
-  The minimum information needed to define a node is an "id"
+  The minimum information needed to define a node is an *id*
   property. All IDs must (naturally) be unique; nodes with the same id
   will clobber each other internally.
 
   Another common property of a node is its label, or identifying
-  readable string. This is the property "lbl". This is an optional
+  readable string. This is the property *lbl*. This is an optional
   property.
 
-  Nodes may also have an arbitrary "meta" property passed along for
+  Nodes may also have an arbitrary *meta* property passed along for
   user and sub-class purposes.
 
   A graph with a single simple node could be:
@@ -52,17 +52,17 @@ This is an overview of the graph structure used in BBOP JS.
 ** Edges
 
   The minimum information needed to define an edge are the
-  subject/source and object/target properties, defined as "sub" and
-  "obj" respectively. Internally, there is also a default
+  subject/source and object/target properties, defined as *sub* and
+  *obj* respectively. Internally, there is also a default
   predicate/relation property, which must be defined--if you do not
   define one yourself explicitly, you will be automatically be given
   the APIs default one (which can be set). 
 
   Internally, edges are mostly "anonymous", being defined my the sum
-  of the "sub", "obj", and "pred" properties. If two edges share the
+  of the *sub*, *obj*, and *pred* properties. If two edges share the
   same combination they will clobber.
 
-  Edges may also have an arbitrary "meta" property passed along for
+  Edges may also have an arbitrary *meta* property passed along for
   user and sub-class purposes.
 
   #+BEGIN_SRC json

@@ -9,23 +9,133 @@ This is an overview of the graph structure used in BBOP JS.
 
   In this model--and we're going to be talking about the JSON model
   for construction and storage here on out, not the underlying model
-  which is rather more complex)-- a graph is a list of nodes and
-  edges. A trivial degenerate graph would be:
+  which is rather more complex)-- a graph is a list of "nodes" and
+  "edges". A trivial degenerate graph would be:
 
   #+BEGIN_SRC json
 {
-    "edges": [],
-    "nodes": []
+    "nodes": [],
+    "edges": []
+}
+  #+END_SRC
+
+  Graphs may also have an arbitrary "meta" property passed along for
+  user and sub-class purposes. (TODO: is this actually true?)
+
+** Nodes
+
+  The minimum information needed to define a node is an "id"
+  property. All IDs must (naturally) be unique; nodes with the same id
+  will clobber each other internally.
+
+  Another common property of a node is its label, or identifying
+  readable string. This is the property "lbl". This is an optional
+  property.
+
+  Nodes may also have an arbitrary "meta" property passed along for
+  user and sub-class purposes.
+
+  A graph with a single simple node could be:
+
+  #+BEGIN_SRC json
+{
+    "nodes": [
+        {
+            "lbl": "single-organism metabolic process",
+            "id": "GO:0044710"
+        }
+    ],
+    "edges": []
+}
+  #+END_SRC
+
+** Edges
+
+  The minimum information needed to define an edge are the
+  subject/source and object/target properties, defined as "sub" and
+  "obj" respectively. Internally, there is also a default
+  predicate/relation property, which must be defined--if you do not
+  define one yourself explicitly, you will be automatically be given
+  the APIs default one (which can be set). 
+
+  Internally, edges are mostly "anonymous", being defined my the sum
+  of the "sub", "obj", and "pred" properties. If two edges share the
+  same combination they will clobber.
+
+  Edges may also have an arbitrary "meta" property passed along for
+  user and sub-class purposes.
+
+  #+BEGIN_SRC json
+{
+    "nodes": [
+        {
+            "id": "GO:0043474",
+            "lbl": "pigment metabolic process involved in pigmentation"
+        },
+        {
+            "id": "GO:0043475",
+            "lbl": "pigment metabolic process involved in pigment accumulation"
+        }
+    ],
+    "edges": [
+        {
+            "sub": "GO:0043475",
+            "obj": "GO:0043474",
+            "pred": "is_a"
+        }
+    ]
 }
   #+END_SRC
 
 * An Example
 
-  Given this, let's look at [[http://amigo.geneontology.org/amigo/term/GO:0043474#display-graph-tab][GO:0043474]]. The JSON that would fully
+  Given the above, let's look at [[http://amigo.geneontology.org/amigo/term/GO:0043474#display-graph-tab][GO:0043474]]. The JSON that would fully
   define all aspects of the graph would be:
 
   #+BEGIN_SRC json
 {
+    "nodes": [
+        {
+            "lbl": "single-organism metabolic process",
+            "id": "GO:0044710"
+        },
+        {
+            "lbl": "pigment metabolic process",
+            "id": "GO:0042440"
+        },
+        {
+            "lbl": "pigment metabolic process involved in pigment accumulation",
+            "id": "GO:0043475"
+        },
+        {
+            "lbl": "pigment metabolic process involved in developmental pigmentation",
+            "id": "GO:0043324"
+        },
+        {
+            "lbl": "single-organism process",
+            "id": "GO:0044699"
+        },
+        {
+            "lbl": "pigment metabolic process involved in pigmentation",
+            "id": "GO:0043474"
+        },
+        {
+            "lbl": "pigmentation",
+            "id": "GO:0043473"
+        },
+        {
+            "lbl": "metabolic process",
+            "id": "GO:0008152"
+        },
+        {
+            "lbl": "ocellus pigment metabolic process",
+            "id": "GO:0046158"
+        },
+        {
+            "lbl": "biological_process",
+            "id": "GO:0008150"
+        }
+    ],
     "edges": [
         {
             "pred": "is_a",
@@ -81,48 +191,6 @@ This is an overview of the graph structure used in BBOP JS.
             "pred": "is_a",
             "obj": "GO:0043474",
             "sub": "GO:0043475"
-        }
-    ],
-    "nodes": [
-        {
-            "lbl": "single-organism metabolic process",
-            "id": "GO:0044710"
-        },
-        {
-            "lbl": "pigment metabolic process",
-            "id": "GO:0042440"
-        },
-        {
-            "lbl": "pigment metabolic process involved in pigment accumulation",
-            "id": "GO:0043475"
-        },
-        {
-            "lbl": "pigment metabolic process involved in developmental pigmentation",
-            "id": "GO:0043324"
-        },
-        {
-            "lbl": "single-organism process",
-            "id": "GO:0044699"
-        },
-        {
-            "lbl": "pigment metabolic process involved in pigmentation",
-            "id": "GO:0043474"
-        },
-        {
-            "lbl": "pigmentation",
-            "id": "GO:0043473"
-        },
-        {
-            "lbl": "metabolic process",
-            "id": "GO:0008152"
-        },
-        {
-            "lbl": "ocellus pigment metabolic process",
-            "id": "GO:0046158"
-        },
-        {
-            "lbl": "biological_process",
-            "id": "GO:0008150"
         }
     ]
 }

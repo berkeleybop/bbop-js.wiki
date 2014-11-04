@@ -25,7 +25,7 @@
       involve the reference/topic node
 
   The purpose is to give consuming widgets a way of knowing the
-  relationships between a node and its neighbors without having to
+  relationships between a node and its local area without having to
   perform reasoning on the client side.
 
 * An Example

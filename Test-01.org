@@ -1,3 +1,0 @@
-* Playground for wiki
-** testing this
-and that as well

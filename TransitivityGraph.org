@@ -127,3 +127,9 @@
     ]
 }
   #+END_SRC
+
+* Troubleshooting, Caveats, and Fail Modes
+
+There is currently one large hole in this as far as the practical implementation of getting closures in the Gene Ontology code base: irreducible relationship chains (re: expression materializing reasoner). In some cases, the produced transitivity graph may have nodes for which there are no edges. While this may seem nuts on the face of it, it's because the (current) reasoning could not come up with something acceptably simple.
+
+To deal with this, the bbop-js (and amigo) code is setup to regard a no-edge state in a transitivity graph as a "ghost" edge--the graph did not return it, but we know it's there and we're going to display something anyways.
